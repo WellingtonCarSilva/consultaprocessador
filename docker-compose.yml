@@ -1,0 +1,8 @@
+services:
+  kafka:
+    image: apache/kafka:latest
+    ports: ["9092:9092"]
+    healthcheck:
+      test: /opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list
+      interval: 5s
+      retries: 20

@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/ConsultaProcessor/ConsultaProcessor.csproj" />
+    <Project Path="src/WebhookReceiver/WebhookReceiver.csproj" />
+  </Folder>
+</Solution>
